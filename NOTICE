@@ -1,0 +1,61 @@
+CSF 2.0 Concept Lens - NOTICE
+=============================
+
+Copyright (c) 2026 [Author name]
+
+1. What this is
+---------------
+An independent, educational reference that maps the core concepts of the
+NIST Cybersecurity Framework (CSF) 2.0 and how they relate. It is not a NIST
+publication.
+
+2. Disclaimer and limitation of liability
+-----------------------------------------
+- Educational reference only. It is not professional, legal, audit or
+  compliance advice.
+- Do not use it as the basis for a compliance, risk or security decision
+  without checking the official NIST publications:
+  - NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
+  - NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0:
+    https://doi.org/10.6028/NIST.CSWP.29
+- Provided "as is", without warranty of any kind, express or implied,
+  including accuracy, completeness, currency, or fitness for a purpose.
+- To the extent permitted by law, the author is not liable for any loss or
+  damage of any kind that comes from the use of, or reliance on, this work.
+- The work is not maintained to any service level. The author makes no
+  promise to correct, update or support it.
+- The no-warranty and limitation-of-liability terms in LICENSE (MIT) and
+  LICENSE-CONTENT (CC BY 4.0, Section 5) also apply.
+
+3. NIST
+-------
+- The names NIST, CSF and the titles of NIST publications are used only to
+  identify the sources. The work is not affiliated with, sponsored by or
+  endorsed by NIST.
+- Text quoted from NIST publications is a work of the United States
+  Government and is not subject to copyright protection in the United States
+  (17 U.S.C. 105). It may be subject to foreign copyright. Sources used:
+  NIST CSWP 29 (CSF 2.0); NIST SP 800-30r1, SP 800-37r2, SP 800-39,
+  SP 800-50r1, SP 800-53r5, SP 800-61r3, SP 800-218, SP 1301, SP 1302;
+  NIST IR 8286r1; NIST CSWP 50; NISTIR 4734; and the NIST CSRC Glossary
+  (https://csrc.nist.gov/glossary).
+- Most definitions are quoted word for word. Some are edited to spell out
+  abbreviations, and a few are adapted by the author. Adapted text is the
+  author's content (see LICENSE-CONTENT), not NIST text.
+
+4. Third-party wording quoted through NIST
+------------------------------------------
+Some NIST glossary entries quote other organisations; such wording keeps its
+owners' rights. On 9 Dec 2026 the definitions that NIST credits to ISO, IEC,
+IEEE or COSO sources were replaced with NIST wording. At version 1.0.2:
+- Risk appetite comes from NIST IR 8286r1, which cites OMB Circular A-123
+  (a US Government work).
+- Cybersecurity risk comes from NIST CSWP 50, which the NIST CSRC Glossary
+  credits to PL 113-283 (FISMA). The phrase "effect of uncertainty" is also
+  used in ISO 31000; it is quoted here from NIST.
+
+5. Fonts
+--------
+Inter (https://github.com/rsms/inter) and Libre Caslon Text are licensed
+under the SIL Open Font License 1.1. See fonts/OFL-inter.txt and
+fonts/OFL-librecaslontext.txt.

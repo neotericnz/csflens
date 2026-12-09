@@ -2,13 +2,14 @@
 <html lang="en-NZ">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CSF 2.0 Concept Lens</title>
 <meta name="description" content="A concept lens for the NIST Cybersecurity Framework 2.0: cybersecurity concepts, CSF outcomes and roles, each with a NIST definition, linked by typed relationships. Not affiliated with or endorsed by NIST.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CSF 2.0 Concept Lens">
 <meta property="og:description" content="A concept lens for the NIST Cybersecurity Framework 2.0: cybersecurity concepts, CSF outcomes and roles, each with a NIST definition, linked by typed relationships. Not affiliated with or endorsed by NIST.">
-<!-- DEPLOY: replace SITE_URL with the full https address of this site (LinkedIn needs an absolute image URL) -->
 <meta property="og:url" content="SITE_URL/">
 <meta property="og:image" content="SITE_URL/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -22,20 +23,22 @@
 <body>
 <header class="top">
 <a class="brand" href="#">CSF 2.0 Concept Lens</a>
-<span class="draft">Version 1.0.1</span>
+<span class="draft">Version 1.0.2</span>
 <nav class="nav" aria-label="Browse"><button type="button" data-tab="f" aria-expanded="false" aria-controls="browse">Functions</button><button type="button" data-tab="d" aria-expanded="false" aria-controls="browse">Domains</button><button type="button" data-tab="a" aria-expanded="false" aria-controls="browse">A to Z</button></nav>
-<div class="sw"><label for="q" style="position:absolute;left:-9999px">Search concepts and roles</label><input id="q" type="search" placeholder="Search concepts, roles and definitions" autocomplete="off"><div id="hits" role="listbox"></div></div>
+<div class="sw"><label for="q" style="position:absolute;left:-9999px">Search concepts and roles</label><input id="q" type="search" placeholder="Search concepts, roles and definitions" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-keyshortcuts="/" title="Press / to search"><div id="hits" role="listbox"></div></div>
 </header>
 <div id="scrim"></div>
 <aside id="browse" role="dialog" aria-modal="true" aria-label="Browse concepts"><div class="bhead"><div class="btabs" role="tablist"><button type="button" role="tab" data-t="f">Functions</button><button type="button" role="tab" data-t="d">Domains</button><button type="button" role="tab" data-t="a">A to Z</button></div><button type="button" class="bclose" aria-label="Close">×</button></div><div class="bbody" id="bbody"></div></aside>
-<main id="app" aria-live="polite"></main>
+<p id="announce" class="vh" aria-live="polite"></p>
+<main id="app"></main>
 <footer>
 <dl class="fb">
 <div><dt>About</dt><dd>An interactive map of the core concepts in the NIST Cybersecurity Framework (CSF) 2.0 and how they relate. Created by <span data-cfg="author">[Author name]</span> · <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn profile</a></dd></div>
 <div><dt>Sources</dt><dd>Definitions come from NIST CSF 2.0 (CSWP 29), related NIST guidance and the NIST CSRC Glossary. Most are quoted word for word. Some are edited to spell out abbreviations, and a few are adapted from NIST text.</dd></div>
-<div><dt>How to read it</dt><dd>CSF Functions show where the CSF 2.0 Core names each concept. Security domains group the CSF Categories and are not a NIST term. Relations are the author's model, based on NIST text.</dd></div>
-<div><dt>Disclaimer</dt><dd>Independent reference. Not affiliated with or endorsed by NIST.</dd></div>
-<div><dt>Status</dt><dd>Version 1.0.1 · 9 Dec 2026 · Send corrections through <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn</a></dd></div>
+<div><dt>How to read it</dt><dd>CSF Functions show where the CSF 2.0 Core names each concept. "CSF structure" groups the concepts that describe the Framework itself; it is not a CSF Function. The badges "CSF Function" and "CSF Category" mark the outcome groups of the CSF 2.0 Core; their names show the CSF identifier, for example Policy (GV.PO). Each CSF Category includes all its Subcategories: a link based on a Subcategory is shown on its Category. "Is a" links a named CSF item to its set (Tier 1 Partial is a Cybersecurity Framework Tier); "is a type of" links a general concept to a broader one. Shapes: circle = concept, square = CSF Category or Function, person = role. Security domains group the CSF Categories and are not a NIST term. Relations are the author's model, based on NIST text.</dd></div>
+<div><dt>Disclaimer</dt><dd>Educational reference only. It is not professional, legal or compliance advice. Do not use it as the basis for a compliance or security decision without checking the official NIST publications (<a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework</a>). Provided "as is", with no warranty of accuracy or completeness. The author is not liable for any use of it. NIST names are used only to identify the sources. Not affiliated with or endorsed by NIST.</dd></div>
+<div><dt>Licence</dt><dd>Code: <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer">MIT</a>. The author's original content (concept selection, relationships, domains, adapted definitions): <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. NIST text is a work of the US Government. Wording that NIST quotes from other sources keeps its owners' rights.</dd></div>
+<div><dt>Status</dt><dd>Version 1.0.2 · 9 Dec 2026 · Not maintained to any service level · Contact: <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn</a></dd></div>
 </dl>
 </footer>
 <script src="js/config.js"></script>

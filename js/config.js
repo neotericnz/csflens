@@ -1,6 +1,6 @@
-/* EDIT HERE: your name and the full LinkedIn profile address (starting https://).
-   The footer uses these values in 3 places. */
+/* Site settings. author and linkedin appear in the footer; site is used by Copy link.
+   Values that do not start with https:// are ignored. */
 window.CSF_LENS_CONFIG = {
-  author: "Kranthi A",
-  linkedin: "https://www.linkedin.com/in/kkamaravadi/"
+  author: "Kranthi Amaravadi",
+  linkedin: "https://www.linkedin.com/in/kkamaravadi/",
 };
