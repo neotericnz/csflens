@@ -1,0 +1,12 @@
+LICENCE PLACEHOLDER: Mr.K to choose before the repository is made public.
+
+Things to decide:
+1. A licence for the code (HTML, CSS, JavaScript), for example MIT or Apache-2.0.
+2. A licence or terms for the editor content: the concept selection, the relationship model,
+   the security-domain grouping, and the adapted definitions, for example CC BY 4.0.
+3. NIST text: works of the US Government are generally not subject to copyright in the
+   United States. NIST asks for attribution. Some NIST glossary entries cite third-party
+   sources; see README section "Sources and disclaimer".
+
+Fonts in fonts/ are under the SIL Open Font License 1.1 (fonts/OFL-inter.txt,
+fonts/OFL-librecaslontext.txt). Keep those files with the fonts.
