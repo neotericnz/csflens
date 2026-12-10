@@ -22,24 +22,30 @@
 </head>
 <body>
 <header class="top">
-<a class="brand" href="#">CSF 2.0 Concept Lens</a>
-<span class="draft">Version 1.0.2</span>
-<nav class="nav" aria-label="Browse"><button type="button" data-tab="f" aria-expanded="false" aria-controls="browse">Functions</button><button type="button" data-tab="d" aria-expanded="false" aria-controls="browse">Domains</button><button type="button" data-tab="a" aria-expanded="false" aria-controls="browse">A to Z</button></nav>
-<div class="sw"><label for="q" style="position:absolute;left:-9999px">Search concepts and roles</label><input id="q" type="search" placeholder="Search concepts, roles and definitions" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-keyshortcuts="/" title="Press / to search"><div id="hits" role="listbox"></div></div>
+<a class="brand" href="#home">CSF 2.0 Concept Lens</a>
+<span class="ver">Version 2.0</span>
+<nav class="nav" aria-label="Maps"><a href="#home" data-nav="home">Functions</a><a href="#domains" data-nav="domains">Domains</a></nav>
+<div class="sw"><label for="q" class="vh">Search for a concept</label><input id="q" type="search" placeholder="Search for a concept" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hits" aria-keyshortcuts="/" title="Press / to search"><div id="hits" role="listbox"></div><a class="azl" href="#az">Browse A to Z</a></div>
 </header>
-<div id="scrim"></div>
-<aside id="browse" role="dialog" aria-modal="true" aria-label="Browse concepts"><div class="bhead"><div class="btabs" role="tablist"><button type="button" role="tab" data-t="f">Functions</button><button type="button" role="tab" data-t="d">Domains</button><button type="button" role="tab" data-t="a">A to Z</button></div><button type="button" class="bclose" aria-label="Close">×</button></div><div class="bbody" id="bbody"></div></aside>
 <p id="announce" class="vh" aria-live="polite"></p>
+<div class="tipw"><details class="tips" open><summary>How to use the Lens</summary><div class="tb">
+<p>CSF 2.0 Concept Lens is an interactive map of cybersecurity concepts, built from NIST CSF 2.0 and other NIST sources, that shows how the concepts connect.</p>
+<ol>
+<li>Find a concept. Start from <a href="#home">Functions</a> or <a href="#domains">Domains</a>, search for a concept (“/” goes to search), or use <a href="#az">Browse A to Z</a>. Select any linked concept to move it to the centre.</li>
+<li>Read each link as a sentence, for example “Cybersecurity risk threatens Confidentiality”.</li>
+<li>Show the second step to see the next ring of links.</li>
+<li>Share a view. Copy the page link to share the concept that is at the centre.</li>
+</ol>
+<p>Badges: CSF Function, CSF Category, Domain, Concept, Role.</p>
+</div></details></div>
 <main id="app"></main>
 <footer>
-<dl class="fb">
-<div><dt>About</dt><dd>An interactive map of the core concepts in the NIST Cybersecurity Framework (CSF) 2.0 and how they relate. Created by <span data-cfg="author">[Author name]</span> · <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn profile</a></dd></div>
-<div><dt>Sources</dt><dd>Definitions come from NIST CSF 2.0 (CSWP 29), related NIST guidance and the NIST CSRC Glossary. Most are quoted word for word. Some are edited to spell out abbreviations, and a few are adapted from NIST text.</dd></div>
-<div><dt>How to read it</dt><dd>CSF Functions show where the CSF 2.0 Core names each concept. "CSF structure" groups the concepts that describe the Framework itself; it is not a CSF Function. The badges "CSF Function" and "CSF Category" mark the outcome groups of the CSF 2.0 Core; their names show the CSF identifier, for example Policy (GV.PO). Each CSF Category includes all its Subcategories: a link based on a Subcategory is shown on its Category. "Is a" links a named CSF item to its set (Tier 1 Partial is a Cybersecurity Framework Tier); "is a type of" links a general concept to a broader one. Shapes: circle = concept, square = CSF Category or Function, person = role. Security domains group the CSF Categories and are not a NIST term. Relations are the author's model, based on NIST text.</dd></div>
-<div><dt>Disclaimer</dt><dd>Educational reference only. It is not professional, legal or compliance advice. Do not use it as the basis for a compliance or security decision without checking the official NIST publications (<a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework</a>). Provided "as is", with no warranty of accuracy or completeness. The author is not liable for any use of it. NIST names are used only to identify the sources. Not affiliated with or endorsed by NIST.</dd></div>
-<div><dt>Licence</dt><dd>Code: <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer">MIT</a>. The author's original content (concept selection, relationships, domains, adapted definitions): <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. NIST text is a work of the US Government. Wording that NIST quotes from other sources keeps its owners' rights.</dd></div>
-<div><dt>Status</dt><dd>Version 1.0.2 · 9 Dec 2026 · Not maintained to any service level · Contact: <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn</a></dd></div>
-</dl>
+<div class="fb">
+<p class="f1"><strong>CSF 2.0 Concept Lens</strong> · Version 2.0 · By <span data-cfg="author">[Author name]</span> · <a data-cfg="linkedin" href="#LINKEDIN_URL">LinkedIn</a></p>
+<p>An interactive map of the CSF 2.0 core concepts and how they relate. Definitions come from NIST CSF 2.0 (CSWP 29), related NIST guidance and the CSRC Glossary, and most are quoted word for word. Some are edited to spell out abbreviations, and a few are adapted by the author. The relations and domains are the author's model, based on NIST text.</p>
+<p><strong>How to read it:</strong> <span class="fk"><svg class="fi" width="14" height="14" viewBox="-9 -9 18 18" aria-hidden="true"><circle cx="0" cy="0" r="6" fill="currentColor"/></svg> concept</span> · <span class="fk"><svg class="fi" width="14" height="14" viewBox="-9 -9 18 18" aria-hidden="true"><rect x="-6" y="-6" width="12" height="12" rx="2.5" fill="currentColor"/></svg> CSF Function or CSF Category</span> · <span class="fk"><svg class="fi" width="14" height="14" viewBox="-10 -9 20 18" aria-hidden="true"><rect x="-8.5" y="-5" width="17" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Domain</span> · <span class="fk"><svg class="fi" width="14" height="14" viewBox="-9 -9 18 18" aria-hidden="true"><circle cx="0" cy="-3.5" r="3.5" fill="currentColor"/><path d="M-7 7Q-7 0 0 0Q7 0 7 7Z" fill="currentColor"/></svg> Role</span>. Each Category includes all its Subcategories. "CSF structure" and the domains are not NIST terms. Read each link as a sentence. For example: "Cybersecurity risk threatens Confidentiality", "Policy (GV.PO) states outcomes for Cybersecurity policy", "Incident response domain triggers Incident recovery" and "Threat and vulnerability management domain receives Cyber threat intelligence".</p>
+<p>Educational reference only, not professional, legal or compliance advice. Check the <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">official NIST CSF</a> before you make a decision. It is provided "as is", with no warranty, and to the extent permitted by law, the author is not liable for any use of it. NIST names are used only to identify the sources. Not affiliated with or endorsed by NIST. Code: <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer">MIT</a> · Author's content: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · NIST text is a work of the US Government. Wording that NIST quotes from other sources keeps its owners' rights. Not maintained to any service level.</p>
+</div>
 </footer>
 <script src="js/config.js"></script>
 <script src="js/data.js"></script>

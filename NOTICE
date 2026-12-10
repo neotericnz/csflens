@@ -46,8 +46,9 @@ publication.
 4. Third-party wording quoted through NIST
 ------------------------------------------
 Some NIST glossary entries quote other organisations; such wording keeps its
-owners' rights. On 9 Dec 2026 the definitions that NIST credits to ISO, IEC,
-IEEE or COSO sources were replaced with NIST wording. At version 1.0.2:
+owners' rights. This work does not use definitions that NIST credits to ISO,
+IEC, IEEE or COSO sources; NIST wording is used instead. Two definitions have
+a non-NIST origin that NIST names:
 - Risk appetite comes from NIST IR 8286r1, which cites OMB Circular A-123
   (a US Government work).
 - Cybersecurity risk comes from NIST CSWP 50, which the NIST CSRC Glossary
