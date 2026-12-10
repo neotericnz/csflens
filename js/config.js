@@ -2,5 +2,6 @@
    Values that do not start with https:// are ignored. */
 window.CSF_LENS_CONFIG = {
   author: "Kranthi Amaravadi",
-  linkedin: "https://www.linkedin.com/in/kkamaravadi/"
+  linkedin: "https://www.linkedin.com/in/kkamaravadi/",
+   SITE_URL: "https://neotericnz.github.io/csflens/"
 };
